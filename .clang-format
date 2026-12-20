@@ -1,0 +1,29 @@
+---
+Language: Cpp
+BasedOnStyle: Google
+
+# Indentation & Line Width
+IndentWidth: 2
+TabWidth: 2
+UseTab: Never
+ColumnLimit: 100
+
+# Braces & Control Flow
+BreakBeforeBraces: Attach
+IndentCaseLabels: true
+AllowShortBlocksOnASingleLine: Never
+AllowShortFunctionsOnASingleLine: None
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+
+# Pointers & Alignment
+PointerAlignment: Left
+AlignConsecutiveAssignments: Consecutive
+AlignConsecutiveDeclarations: Consecutive
+AlignTrailingComments: true
+SpacesBeforeTrailingComments: 1
+
+# Comments & Includes
+ReflowComments: false
+SortIncludes: Never
+...
